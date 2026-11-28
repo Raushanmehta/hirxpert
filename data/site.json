@@ -1,45 +1,45 @@
 {
-  "SkillFlow": {
+  "Hirxpert": {
     "templateComponents": {
       "template-1": {
         "shared": {
-          "navbar": "SkillFlowNavbar1",
-          "footer": "SkillFlowFooter1"
+          "navbar": "HirxpertNavbar1",
+          "footer": "HirxpertFooter1"
         },
         "pages": {
           "home": {
             "components": [
               {
                 "key": "hero",
-                "component": "SkillFlowHero1"
+                "component": "HirxpertHero1"
               },
               {
                 "key": "about",
-                "component": "SkillFlowAbout1"
+                "component": "HirxpertAbout1"
               },
               {
                 "key": "service",
-                "component": "SkillFlowService1"
+                "component": "HirxpertService1"
               },
               {
                 "key": "cta",
-                "component": "SkillFlowCta1"
+                "component": "HirxpertCta1"
               },
               {
                 "key": "whyChooseUs",
-                "component": "SkillFlowWhyChooseUs1"
+                "component": "HirxpertWhyChooseUs1"
               },
               {
                 "key": "testimonial",
-                "component": "SkillFlowTestimonial1"
+                "component": "HirxpertTestimonial1"
               },
               {
                 "key": "faqs",
-                "component": "SkillFlowFaq1"
+                "component": "HirxpertFaq1"
               },
               {
                 "key": "contact",
-                "component": "SkillFlowContact1"
+                "component": "HirxpertContact1"
               }
             ]
           }
@@ -49,7 +49,7 @@
     "sections": {
       "navbar": {
         "variants": {
-          "SkillFlowNavbar1": {
+          "HirxpertNavbar1": {
             "logo": {
               "src": "/logo/logo-1.webp",
               "alt": "HIRXPERT - Human Resource",
@@ -97,7 +97,7 @@
       },
       "hero": {
         "variants": {
-          "SkillFlowHero1": {
+          "HirxpertHero1": {
             "badge": "MAKE YOUR VISION TO REALITY",
             "titleLine1": "Grow Your Work",
             "titleLine2": "With Expert.",
@@ -122,7 +122,7 @@
       },
       "about": {
         "variants": {
-          "SkillFlowAbout1": {
+          "HirxpertAbout1": {
             "badge": "ABOUT US",
             "title": "Transforming Workplaces Through Innovative HR Solutions",
             "cta": {
@@ -154,7 +154,7 @@
       },
       "service": {
         "variants": {
-          "SkillFlowService1": {
+          "HirxpertService1": {
             "badge": "OUR SERVICES",
             "title": "Human Resources Services",
             "description": "Transforming workplaces through innovative HR solutions",
@@ -197,7 +197,7 @@
       },
       "cta": {
         "variants": {
-          "SkillFlowCta1": {
+          "HirxpertCta1": {
             "panels": [
               {
                 "id": 1,
@@ -241,7 +241,7 @@
       },
       "whyChooseUs": {
         "variants": {
-          "SkillFlowWhyChooseUs1": {
+          "HirxpertWhyChooseUs1": {
             "badge": "Solutions We Provide",
             "title": "Why Choose Us",
             "videoPrompt": "View What Our Client Feels",
@@ -274,7 +274,7 @@
       },
       "testimonial": {
         "variants": {
-          "SkillFlowTestimonial1": {
+          "HirxpertTestimonial1": {
             "badge": "TESTIMONIAL",
             "title": "Human Resources Services",
             "testimonialsList": [
@@ -316,7 +316,7 @@
       },
       "faqs": {
         "variants": {
-          "SkillFlowFaq1": {
+          "HirxpertFaq1": {
             "badge": "COMMON QUESTIONS",
             "title": "Frequently Asked Questions",
             "cta": {
@@ -360,7 +360,7 @@
       },
       "contact": {
         "variants": {
-          "SkillFlowContact1": {
+          "HirxpertContact1": {
             "badge": "CONTACT US",
             "titleLine1": "Let's Work Together To",
             "titleLine2": "Achieve Your Goals",
@@ -389,7 +389,502 @@
       },
       "footer": {
         "variants": {
-          "SkillFlowFooter1": {
+          "HirxpertFooter1": {
+            "logo": {
+              "src": "/logo/logo-1.webp",
+              "alt": "HIRXPERT - Human Resource",
+              "width": 210,
+              "height": 56
+            },
+            "philosophy": "At the heart of our philosophy lies the belief that a thriving workplace is rooted in trust, respect, commitment to continuous growth.",
+            "socialLinks": [
+              {
+                "name": "LinkedIn",
+                "href": "https://linkedin.com"
+              },
+              {
+                "name": "Twitter",
+                "href": "https://twitter.com"
+              },
+              {
+                "name": "Facebook",
+                "href": "https://facebook.com"
+              },
+              {
+                "name": "Instagram",
+                "href": "https://instagram.com"
+              },
+              {
+                "name": "YouTube",
+                "href": "https://youtube.com"
+              }
+            ],
+            "quicklinksTitle": "Quicklinks",
+            "quicklinks": [
+              {
+                "name": "Home",
+                "href": "#home"
+              },
+              {
+                "name": "About Us",
+                "href": "#about"
+              },
+              {
+                "name": "Our Services",
+                "href": "#services"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "#why-choose-us"
+              },
+              {
+                "name": "Testimonials",
+                "href": "#testimonials"
+              },
+              {
+                "name": "FAQs",
+                "href": "#faqs"
+              },
+              {
+                "name": "Contact Us",
+                "href": "#contact"
+              }
+            ],
+            "servicesTitle": "Our Services",
+            "services": [
+              {
+                "name": "Smart Talent Sourcing",
+                "href": "#services"
+              },
+              {
+                "name": "Executive Search & Hiring",
+                "href": "#services"
+              },
+              {
+                "name": "Leadership Development",
+                "href": "#services"
+              },
+              {
+                "name": "Workforce Compliance",
+                "href": "#services"
+              },
+              {
+                "name": "Talent Optimization",
+                "href": "#services"
+              },
+              {
+                "name": "Organizational Culture",
+                "href": "#services"
+              }
+            ],
+            "contactTitle": "Contact Info",
+            "contactInfo": {
+              "inquiryLabel": "Inquiry",
+              "phone": "+10 0000000000",
+              "phoneHref": "tel:+10000000000",
+              "emailLabel": "Email info",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "locationLabel": "Location info",
+              "address": "3170 Rosewood Lane Unit 200 Beverly Hills, CA 90210"
+            },
+            "copyrightText": "© 2026 Copyright Hirxpert. All rights reserved. Powered by Lestow."
+          }
+        }
+      }
+    }
+  },
+  "SkillFlow": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "navbar": "HirxpertNavbar1",
+          "footer": "HirxpertFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "hero",
+                "component": "HirxpertHero1"
+              },
+              {
+                "key": "about",
+                "component": "HirxpertAbout1"
+              },
+              {
+                "key": "service",
+                "component": "HirxpertService1"
+              },
+              {
+                "key": "cta",
+                "component": "HirxpertCta1"
+              },
+              {
+                "key": "whyChooseUs",
+                "component": "HirxpertWhyChooseUs1"
+              },
+              {
+                "key": "testimonial",
+                "component": "HirxpertTestimonial1"
+              },
+              {
+                "key": "faqs",
+                "component": "HirxpertFaq1"
+              },
+              {
+                "key": "contact",
+                "component": "HirxpertContact1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "navbar": {
+        "variants": {
+          "HirxpertNavbar1": {
+            "logo": {
+              "src": "/logo/logo-1.webp",
+              "alt": "HIRXPERT - Human Resource",
+              "width": 195,
+              "height": 56
+            },
+            "navLinks": [
+              {
+                "id": "home",
+                "label": "HOME",
+                "href": "#home"
+              },
+              {
+                "id": "about",
+                "label": "ABOUT",
+                "href": "#about"
+              },
+              {
+                "id": "services",
+                "label": "SERVICES",
+                "href": "#services"
+              },
+              {
+                "id": "why-choose-us",
+                "label": "WHY CHOOSE US",
+                "href": "#why-choose-us"
+              },
+              {
+                "id": "testimonials",
+                "label": "TESTIMONIALS",
+                "href": "#testimonials"
+              },
+              {
+                "id": "faqs",
+                "label": "FAQS",
+                "href": "#faqs"
+              }
+            ],
+            "cta": {
+              "label": "CONTACT",
+              "href": "#contact"
+            }
+          }
+        }
+      },
+      "hero": {
+        "variants": {
+          "HirxpertHero1": {
+            "badge": "MAKE YOUR VISION TO REALITY",
+            "titleLine1": "Grow Your Work",
+            "titleLine2": "With Expert.",
+            "description": "We believe in thinking ahead and creating solutions that meet today's challenges and pave the way for future success.",
+            "cta": {
+              "label": "LEARN MORE",
+              "href": "#about"
+            },
+            "phone": "+10 0000000000",
+            "phoneHref": "tel:+10000000000",
+            "bannerImage": "/images/hero-banner.webp",
+            "cardTopBadge": {
+              "rating": 3,
+              "text": "Find jobs in global"
+            },
+            "cardCenterBadge": {
+              "number": "300+",
+              "label": "Vacancy Hiring"
+            }
+          }
+        }
+      },
+      "about": {
+        "variants": {
+          "HirxpertAbout1": {
+            "badge": "ABOUT US",
+            "title": "Transforming Workplaces Through Innovative HR Solutions",
+            "cta": {
+              "label": "CONTACT US",
+              "href": "#contact"
+            },
+            "teamImage": "/images/about-team.webp",
+            "quote": "Take care of your employees, and they will take care of your business.",
+            "quoteAuthor": "Richard Branson",
+            "features": [
+              {
+                "number": "01",
+                "title": "Sourcing Best Resource",
+                "description": "This includes setting up emergency funds, investing in insurance, and diversifying your investments to minimize potential losses."
+              },
+              {
+                "number": "02",
+                "title": "Save Your Time & Money",
+                "description": "Protecting your financial future is about implementing strategies that shield your wealth from unforeseen risks, such as market."
+              },
+              {
+                "number": "03",
+                "title": "Partners in Team Building",
+                "description": "A focus on excellence means offering clear terms, robust coverage, and exceptional customer service to meet"
+              }
+            ]
+          }
+        }
+      },
+      "service": {
+        "variants": {
+          "HirxpertService1": {
+            "badge": "OUR SERVICES",
+            "title": "Human Resources Services",
+            "description": "Transforming workplaces through innovative HR solutions",
+            "servicesList": [
+              {
+                "id": 1,
+                "category": "Find Top Talent",
+                "title": "Smart Talent Sourcing: Find the Right Fit",
+                "description": "Expert Guidance for Financial Growth. A trusted investment advisor helps clients make informed decisions by balancing risk and sustainable talent growth.",
+                "image": "/images/service-1.webp",
+                "iconName": "UserCheck"
+              },
+              {
+                "id": 2,
+                "category": "Hiring Made Easy",
+                "title": "Executive Search & Leadership Hiring",
+                "description": "Targeted global headhunting for C-suite and senior leaders who steer organizations toward long-term innovation and industry excellence.",
+                "image": "/images/service-2.webp",
+                "iconName": "Handshake"
+              },
+              {
+                "id": 3,
+                "category": "Legal HR Support",
+                "title": "Leadership Development & Coaching",
+                "description": "Comprehensive workforce upskilling, behavioral coaching, and executive mentorship designed to turn high potentials into tomorrow's executives.",
+                "image": "/images/service-3.webp",
+                "iconName": "Users2"
+              },
+              {
+                "id": 4,
+                "category": "Compliance & Safety",
+                "title": "Workforce Strategy & Compliance Advisory",
+                "description": "Protect your business with airtight workplace compliance, labor policies, and proactive risk mitigation strategies tailored to evolving laws.",
+                "image": "/images/service-4.webp",
+                "iconName": "ShieldCheck"
+              }
+            ]
+          }
+        }
+      },
+      "cta": {
+        "variants": {
+          "HirxpertCta1": {
+            "panels": [
+              {
+                "id": 1,
+                "number": "01",
+                "tag": "Leadership",
+                "title": "HR Solutions for the Modern Workplace",
+                "image": "/images/cta-panels-1.webp",
+                "href": "#services",
+                "tagPosition": "bottom"
+              },
+              {
+                "id": 2,
+                "number": "02",
+                "tag": "Management",
+                "title": "Empowering Talent, Driving Success",
+                "image": "/images/cta-panels-2.webp",
+                "href": "#services",
+                "tagPosition": "top"
+              },
+              {
+                "id": 3,
+                "number": "03",
+                "tag": "Interview",
+                "title": "Strategic HR for a Thriving Workforce",
+                "image": "/images/cta-panels-3.webp",
+                "href": "#services",
+                "tagPosition": "bottom"
+              },
+              {
+                "id": 4,
+                "number": "04",
+                "tag": "Development",
+                "title": "HR Leadership: Strategies for Success",
+                "image": "/images/cta-panels-4.webp",
+                "href": "#services",
+                "tagPosition": "top"
+              }
+            ]
+          }
+        }
+      },
+      "whyChooseUs": {
+        "variants": {
+          "HirxpertWhyChooseUs1": {
+            "badge": "Solutions We Provide",
+            "title": "Why Choose Us",
+            "videoPrompt": "View What Our Client Feels",
+            "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1",
+            "stats": [
+              {
+                "id": 1,
+                "label": "Team",
+                "value": "+56M",
+                "description": "Promote physical and mental well-being with access to wellness resources, fitness programs, and mental health support.",
+                "highlighted": false
+              },
+              {
+                "id": 2,
+                "label": "Awards",
+                "value": "32M",
+                "description": "Celebrate your team's achievements with recognition programs, incentives, and rewards that foster a culture of appreciation.",
+                "highlighted": true
+              },
+              {
+                "id": 3,
+                "label": "Projects",
+                "value": "25M",
+                "description": "Foster open dialogue with tools that make it easy for employees to share feedback, ask questions, and stay connected with leadership.",
+                "highlighted": false
+              }
+            ]
+          }
+        }
+      },
+      "testimonial": {
+        "variants": {
+          "HirxpertTestimonial1": {
+            "badge": "TESTIMONIAL",
+            "title": "Human Resources Services",
+            "testimonialsList": [
+              {
+                "id": 1,
+                "rating": 5,
+                "content": "Working with Hirxpert has been an absolute game-changer for our organization. Their team provided expert guidance on streamlining our HR processes, from onboarding to quarterly performance reviews.",
+                "author": "Kristen Stewart",
+                "role": "Team Captain, TechSolutions",
+                "avatar": "/images/avatar-kristen.webp"
+              },
+              {
+                "id": 2,
+                "rating": 5,
+                "content": "The talent acquisition speed and precision exceeded our expectations. Every executive candidate presented was culturally aligned, thoroughly vetted, and ready to make an immediate impact.",
+                "author": "Angelina Jolie",
+                "role": "Chief People Officer, GlobalVentures",
+                "avatar": "/images/avatar-angelina.webp"
+              },
+              {
+                "id": 3,
+                "rating": 5,
+                "content": "Their retention and leadership coaching programs completely transformed our engineering department. Employee turnover plummeted by 38% within six months of implementation.",
+                "author": "David Miller",
+                "role": "VP Operations, ScaleUp Logistics",
+                "avatar": "/images/avatar-kristen.webp"
+              },
+              {
+                "id": 4,
+                "rating": 5,
+                "content": "From labor compliance audits to structuring seamless remote onboarding for hundreds of employees, their dedication and strategic insight are simply unmatched in the HR industry.",
+                "author": "Sophia Ramirez",
+                "role": "Managing Director, Apex Capital",
+                "avatar": "/images/avatar-angelina.webp"
+              }
+            ]
+          }
+        }
+      },
+      "faqs": {
+        "variants": {
+          "HirxpertFaq1": {
+            "badge": "COMMON QUESTIONS",
+            "title": "Frequently Asked Questions",
+            "cta": {
+              "label": "HAVE QUESTIONS? TALK TO US",
+              "href": "#contact"
+            },
+            "faqList": [
+              {
+                "id": 1,
+                "question": "What core HR services does HIRXPERT provide?",
+                "answer": "We provide end-to-end HR solutions including Talent Acquisition & Executive Search, Workforce Planning & Strategy, HR Legal Compliance & Audits, Performance Management Systems, and Leadership Development Programs."
+              },
+              {
+                "id": 2,
+                "question": "How do you source and screen candidates for executive roles?",
+                "answer": "Our multi-tiered executive search utilizes targeted industry mapping, comprehensive competency assessments, peer referencing, and cultural-fit interviews to ensure candidates match both your strategic goals and workplace dynamics."
+              },
+              {
+                "id": 3,
+                "question": "Can HIRXPERT assist small and growing businesses?",
+                "answer": "Yes, we offer agile and scalable HR advisory models tailored specifically for startups and growing enterprises—helping you structure competitive compensation, employee handbooks, onboarding, and compliance without the overhead of a full in-house department."
+              },
+              {
+                "id": 4,
+                "question": "How do you ensure workplace safety and legal compliance?",
+                "answer": "Our legal HR advisors conduct periodic risk audits, design OSHA/state-compliant safety protocols, and build structured grievance redressal mechanisms that protect your enterprise from compliance liabilities and foster employee trust."
+              },
+              {
+                "id": 5,
+                "question": "What is your typical timeline for placement and onboarding?",
+                "answer": "Standard specialized placements are typically completed within 2 to 3 weeks, whereas executive leadership searches take approximately 4 to 6 weeks, complete with background screening and onboarding support."
+              },
+              {
+                "id": 6,
+                "question": "How do your retention strategies improve employee engagement?",
+                "answer": "We build tailored recognition frameworks, clear career pathing blueprints, and wellness initiatives that directly reduce turnover and increase team productivity and workplace satisfaction."
+              }
+            ]
+          }
+        }
+      },
+      "contact": {
+        "variants": {
+          "HirxpertContact1": {
+            "badge": "CONTACT US",
+            "titleLine1": "Let's Work Together To",
+            "titleLine2": "Achieve Your Goals",
+            "description": "Have questions about our services or need assistance with your staffing or career needs? We're here to help!",
+            "info": [
+              {
+                "type": "location",
+                "label": "Our Location",
+                "value": "3170 Rosewood Lane Unit 200 Beverly Hills, CA 90210"
+              },
+              {
+                "type": "phone",
+                "label": "Office Number",
+                "value": "+10 0000000000",
+                "href": "tel:+10000000000"
+              },
+              {
+                "type": "email",
+                "label": "Our Mail",
+                "value": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
+              }
+            ]
+          }
+        }
+      },
+      "footer": {
+        "variants": {
+          "HirxpertFooter1": {
             "logo": {
               "src": "/logo/logo-1.webp",
               "alt": "HIRXPERT - Human Resource",

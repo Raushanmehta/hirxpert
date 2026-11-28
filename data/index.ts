@@ -11,9 +11,14 @@ import {
 
 // Schema types
 export type RawSiteData = typeof rawSiteData;
-export type SkillFlowSchema = typeof rawSiteData.SkillFlow;
-export type SkillFlowSections = SkillFlowSchema["sections"];
-export type SkillFlowTemplateComponents = SkillFlowSchema["templateComponents"];
+export type HirxpertSchema = typeof rawSiteData.Hirxpert;
+export type HirxpertSections = HirxpertSchema["sections"];
+export type HirxpertTemplateComponents = HirxpertSchema["templateComponents"];
+
+// Backward compatibility types
+export type SkillFlowSchema = HirxpertSchema;
+export type SkillFlowSections = HirxpertSections;
+export type SkillFlowTemplateComponents = HirxpertTemplateComponents;
 
 // Section props
 export interface SectionProps<T = unknown> {
@@ -26,24 +31,36 @@ export interface SectionProps<T = unknown> {
 }
 
 // Section models
-export type SkillFlowNavbarData = SkillFlowSections["navbar"]["variants"]["SkillFlowNavbar1"];
-export type SkillFlowFooterData = SkillFlowSections["footer"]["variants"]["SkillFlowFooter1"];
-export type SkillFlowHeroData = SkillFlowSections["hero"]["variants"]["SkillFlowHero1"];
-export type SkillFlowAboutData = SkillFlowSections["about"]["variants"]["SkillFlowAbout1"];
-export type SkillFlowServiceData = SkillFlowSections["service"]["variants"]["SkillFlowService1"];
-export type SkillFlowCtaData = SkillFlowSections["cta"]["variants"]["SkillFlowCta1"];
-export type SkillFlowWhyChooseUsData = SkillFlowSections["whyChooseUs"]["variants"]["SkillFlowWhyChooseUs1"];
-export type SkillFlowTestimonialData = SkillFlowSections["testimonial"]["variants"]["SkillFlowTestimonial1"];
-export type SkillFlowFaqData = SkillFlowSections["faqs"]["variants"]["SkillFlowFaq1"];
-export type SkillFlowContactData = SkillFlowSections["contact"]["variants"]["SkillFlowContact1"];
+export type HirxpertNavbarData = HirxpertSections["navbar"]["variants"]["HirxpertNavbar1"];
+export type HirxpertFooterData = HirxpertSections["footer"]["variants"]["HirxpertFooter1"];
+export type HirxpertHeroData = HirxpertSections["hero"]["variants"]["HirxpertHero1"];
+export type HirxpertAboutData = HirxpertSections["about"]["variants"]["HirxpertAbout1"];
+export type HirxpertServiceData = HirxpertSections["service"]["variants"]["HirxpertService1"];
+export type HirxpertCtaData = HirxpertSections["cta"]["variants"]["HirxpertCta1"];
+export type HirxpertWhyChooseUsData = HirxpertSections["whyChooseUs"]["variants"]["HirxpertWhyChooseUs1"];
+export type HirxpertTestimonialData = HirxpertSections["testimonial"]["variants"]["HirxpertTestimonial1"];
+export type HirxpertFaqData = HirxpertSections["faqs"]["variants"]["HirxpertFaq1"];
+export type HirxpertContactData = HirxpertSections["contact"]["variants"]["HirxpertContact1"];
+
+// Backward compatibility aliases for section models
+export type SkillFlowNavbarData = HirxpertNavbarData;
+export type SkillFlowFooterData = HirxpertFooterData;
+export type SkillFlowHeroData = HirxpertHeroData;
+export type SkillFlowAboutData = HirxpertAboutData;
+export type SkillFlowServiceData = HirxpertServiceData;
+export type SkillFlowCtaData = HirxpertCtaData;
+export type SkillFlowWhyChooseUsData = HirxpertWhyChooseUsData;
+export type SkillFlowTestimonialData = HirxpertTestimonialData;
+export type SkillFlowFaqData = HirxpertFaqData;
+export type SkillFlowContactData = HirxpertContactData;
 
 // Sub models
-export type NavItem = SkillFlowNavbarData["navLinks"][0];
-export type RawServiceItem = SkillFlowServiceData["servicesList"][0];
-export type TestimonialItem = SkillFlowTestimonialData["testimonialsList"][0];
-export type CtaPanelItem = SkillFlowCtaData["panels"][0];
-export type FaqItem = SkillFlowFaqData["faqList"][0];
-export type ContactInfoItem = SkillFlowContactData["info"][0];
+export type NavItem = HirxpertNavbarData["navLinks"][0];
+export type RawServiceItem = HirxpertServiceData["servicesList"][0];
+export type TestimonialItem = HirxpertTestimonialData["testimonialsList"][0];
+export type CtaPanelItem = HirxpertCtaData["panels"][0];
+export type FaqItem = HirxpertFaqData["faqList"][0];
+export type ContactInfoItem = HirxpertContactData["info"][0];
 
 // Hydrated items
 export interface ServiceItem {
@@ -65,60 +82,61 @@ export const iconMap: Record<string, LucideIcon> = {
 };
 
 // Aliases
-export type HeroData = SkillFlowHeroData;
-export type AboutData = SkillFlowAboutData;
-export type ServicesData = SkillFlowServiceData;
-export type TestimonialsData = SkillFlowTestimonialData;
-export type CtaData = SkillFlowCtaData;
-export type WhyChooseUsData = SkillFlowWhyChooseUsData;
-export type FaqData = SkillFlowFaqData;
-export type ContactData = SkillFlowContactData;
-export type FooterData = SkillFlowFooterData;
-export type NavbarData = SkillFlowNavbarData;
+export type HeroData = HirxpertHeroData;
+export type AboutData = HirxpertAboutData;
+export type ServicesData = HirxpertServiceData;
+export type TestimonialsData = HirxpertTestimonialData;
+export type CtaData = HirxpertCtaData;
+export type WhyChooseUsData = HirxpertWhyChooseUsData;
+export type FaqData = HirxpertFaqData;
+export type ContactData = HirxpertContactData;
+export type FooterData = HirxpertFooterData;
+export type NavbarData = HirxpertNavbarData;
 
 // Site data
-const sec = rawSiteData.SkillFlow.sections;
+const sec = rawSiteData.Hirxpert.sections;
 
 export const site = {
-  navbar: sec.navbar.variants.SkillFlowNavbar1,
-  footer: sec.footer.variants.SkillFlowFooter1,
-  hero: sec.hero.variants.SkillFlowHero1,
-  about: sec.about.variants.SkillFlowAbout1,
-  service: sec.service.variants.SkillFlowService1,
-  services: sec.service.variants.SkillFlowService1,
-  cta: sec.cta.variants.SkillFlowCta1,
-  ctaPanels: sec.cta.variants.SkillFlowCta1.panels,
-  whyChooseUs: sec.whyChooseUs.variants.SkillFlowWhyChooseUs1,
-  testimonial: sec.testimonial.variants.SkillFlowTestimonial1,
-  testimonials: sec.testimonial.variants.SkillFlowTestimonial1,
+  navbar: sec.navbar.variants.HirxpertNavbar1,
+  footer: sec.footer.variants.HirxpertFooter1,
+  hero: sec.hero.variants.HirxpertHero1,
+  about: sec.about.variants.HirxpertAbout1,
+  service: sec.service.variants.HirxpertService1,
+  services: sec.service.variants.HirxpertService1,
+  cta: sec.cta.variants.HirxpertCta1,
+  ctaPanels: sec.cta.variants.HirxpertCta1.panels,
+  whyChooseUs: sec.whyChooseUs.variants.HirxpertWhyChooseUs1,
+  testimonial: sec.testimonial.variants.HirxpertTestimonial1,
+  testimonials: sec.testimonial.variants.HirxpertTestimonial1,
   faqs: {
-    ...sec.faqs.variants.SkillFlowFaq1,
-    items: sec.faqs.variants.SkillFlowFaq1.faqList,
-    ctaText: sec.faqs.variants.SkillFlowFaq1.cta.label,
-    ctaHref: sec.faqs.variants.SkillFlowFaq1.cta.href,
+    ...sec.faqs.variants.HirxpertFaq1,
+    items: sec.faqs.variants.HirxpertFaq1.faqList,
+    ctaText: sec.faqs.variants.HirxpertFaq1.cta.label,
+    ctaHref: sec.faqs.variants.HirxpertFaq1.cta.href,
   },
-  contact: sec.contact.variants.SkillFlowContact1,
+  contact: sec.contact.variants.HirxpertContact1,
 
   // Legacy keys
-  navbarData: sec.navbar.variants.SkillFlowNavbar1,
-  footerData: sec.footer.variants.SkillFlowFooter1,
-  heroData: sec.hero.variants.SkillFlowHero1,
-  aboutData: sec.about.variants.SkillFlowAbout1,
-  serviceData: sec.service.variants.SkillFlowService1,
-  servicesData: sec.service.variants.SkillFlowService1,
-  ctaData: sec.cta.variants.SkillFlowCta1,
-  whyChooseUsData: sec.whyChooseUs.variants.SkillFlowWhyChooseUs1,
-  testimonialData: sec.testimonial.variants.SkillFlowTestimonial1,
-  testimonialsData: sec.testimonial.variants.SkillFlowTestimonial1,
-  faqsData: sec.faqs.variants.SkillFlowFaq1,
-  contactData: sec.contact.variants.SkillFlowContact1,
+  navbarData: sec.navbar.variants.HirxpertNavbar1,
+  footerData: sec.footer.variants.HirxpertFooter1,
+  heroData: sec.hero.variants.HirxpertHero1,
+  aboutData: sec.about.variants.HirxpertAbout1,
+  serviceData: sec.service.variants.HirxpertService1,
+  servicesData: sec.service.variants.HirxpertService1,
+  ctaData: sec.cta.variants.HirxpertCta1,
+  whyChooseUsData: sec.whyChooseUs.variants.HirxpertWhyChooseUs1,
+  testimonialData: sec.testimonial.variants.HirxpertTestimonial1,
+  testimonialsData: sec.testimonial.variants.HirxpertTestimonial1,
+  faqsData: sec.faqs.variants.HirxpertFaq1,
+  contactData: sec.contact.variants.HirxpertContact1,
 
   // Root references
-  SkillFlow: rawSiteData.SkillFlow,
+  Hirxpert: rawSiteData.Hirxpert,
+  SkillFlow: rawSiteData.Hirxpert,
 };
 
 // Hydrated collections
-export const servicesData: ServiceItem[] = sec.service.variants.SkillFlowService1.servicesList.map(
+export const servicesData: ServiceItem[] = sec.service.variants.HirxpertService1.servicesList.map(
   (item: RawServiceItem) => ({
     ...item,
     icon: iconMap[item.iconName] || UserCheck,
@@ -126,7 +144,7 @@ export const servicesData: ServiceItem[] = sec.service.variants.SkillFlowService
 );
 
 export const testimonialsData: TestimonialItem[] =
-  sec.testimonial.variants.SkillFlowTestimonial1.testimonialsList;
+  sec.testimonial.variants.HirxpertTestimonial1.testimonialsList;
 
 export const siteData = site;
 export const siteMap = site;

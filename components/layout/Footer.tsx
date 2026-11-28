@@ -190,7 +190,22 @@ export default function Footer() {
       <div className="relative border-t border-white/[0.08] py-6 px-4">
         <div className="max-w-[1440px] mx-auto flex items-center justify-center relative">
           <p className="text-center text-xs sm:text-[13.5px] text-gray-400 font-normal">
-            {footer.copyrightText}
+            {typeof footer.copyrightText === "string" && footer.copyrightText.includes("Lestow") ? (
+              <>
+                {footer.copyrightText.replace(/Powered by Lestow\.?/i, "Powered by ")}
+                <a
+                  href="https://lestow.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-white hover:text-[#f6cc66] transition-colors underline-offset-2 hover:underline"
+                >
+                  Lestow
+                </a>
+                .
+              </>
+            ) : (
+              footer.copyrightText
+            )}
           </p>
 
           {/* Scroll top */}
