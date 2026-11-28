@@ -9,13 +9,13 @@ import {
   LucideIcon,
 } from "lucide-react";
 
-// ── Root Schema Types ──
+// Schema types
 export type RawSiteData = typeof rawSiteData;
 export type SkillFlowSchema = typeof rawSiteData.SkillFlow;
 export type SkillFlowSections = SkillFlowSchema["sections"];
 export type SkillFlowTemplateComponents = SkillFlowSchema["templateComponents"];
 
-// ── Universal SectionProps Interface ──
+// Section props
 export interface SectionProps<T = unknown> {
   data?: T;
   className?: string;
@@ -25,7 +25,7 @@ export interface SectionProps<T = unknown> {
   onUpdate?: (newData: Partial<T>) => void;
 }
 
-// ── Strongly Typed Section Variant Data Models ──
+// Section models
 export type SkillFlowNavbarData = SkillFlowSections["navbar"]["variants"]["SkillFlowNavbar1"];
 export type SkillFlowFooterData = SkillFlowSections["footer"]["variants"]["SkillFlowFooter1"];
 export type SkillFlowHeroData = SkillFlowSections["hero"]["variants"]["SkillFlowHero1"];
@@ -37,7 +37,7 @@ export type SkillFlowTestimonialData = SkillFlowSections["testimonial"]["variant
 export type SkillFlowFaqData = SkillFlowSections["faqs"]["variants"]["SkillFlowFaq1"];
 export type SkillFlowContactData = SkillFlowSections["contact"]["variants"]["SkillFlowContact1"];
 
-// ── Inferred Sub-item Data Models ──
+// Sub models
 export type NavItem = SkillFlowNavbarData["navLinks"][0];
 export type RawServiceItem = SkillFlowServiceData["servicesList"][0];
 export type TestimonialItem = SkillFlowTestimonialData["testimonialsList"][0];
@@ -45,7 +45,7 @@ export type CtaPanelItem = SkillFlowCtaData["panels"][0];
 export type FaqItem = SkillFlowFaqData["faqList"][0];
 export type ContactInfoItem = SkillFlowContactData["info"][0];
 
-// ── Service Item with Hydrated Icon ──
+// Hydrated items
 export interface ServiceItem {
   id: number;
   category: string;
@@ -64,7 +64,7 @@ export const iconMap: Record<string, LucideIcon> = {
   TrendingUp,
 };
 
-// ── Convenience Aliases ──
+// Aliases
 export type HeroData = SkillFlowHeroData;
 export type AboutData = SkillFlowAboutData;
 export type ServicesData = SkillFlowServiceData;
@@ -76,7 +76,7 @@ export type ContactData = SkillFlowContactData;
 export type FooterData = SkillFlowFooterData;
 export type NavbarData = SkillFlowNavbarData;
 
-// ── Default Site Data (Unified Schema Node Map matching print-axis) ──
+// Site data
 const sec = rawSiteData.SkillFlow.sections;
 
 export const site = {
@@ -99,7 +99,7 @@ export const site = {
   },
   contact: sec.contact.variants.SkillFlowContact1,
 
-  // Compatibility & Legacy Keys
+  // Legacy keys
   navbarData: sec.navbar.variants.SkillFlowNavbar1,
   footerData: sec.footer.variants.SkillFlowFooter1,
   heroData: sec.hero.variants.SkillFlowHero1,
@@ -113,11 +113,11 @@ export const site = {
   faqsData: sec.faqs.variants.SkillFlowFaq1,
   contactData: sec.contact.variants.SkillFlowContact1,
 
-  // Root References
+  // Root references
   SkillFlow: rawSiteData.SkillFlow,
 };
 
-// ── Hydrated Data Collections ──
+// Hydrated collections
 export const servicesData: ServiceItem[] = sec.service.variants.SkillFlowService1.servicesList.map(
   (item: RawServiceItem) => ({
     ...item,

@@ -31,7 +31,7 @@ export default function TestimonialSection() {
   return (
     <section id="testimonials" className="relative w-full bg-[#fbfcfb] font-sans py-10 sm:py-16 lg:py-20 select-none overflow-hidden">
       
-      {/* Background Oversized Subtle Quote Marks Watermark in Top Right */}
+      {/* Quote watermark */}
       <div className="absolute top-6 right-8 sm:right-16 lg:right-24 pointer-events-none opacity-[0.06] z-0 select-none">
         <svg
           width="260"
@@ -48,9 +48,9 @@ export default function TestimonialSection() {
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
         
-        {/* Section Header: Subtitle + Headline */}
+        {/* Header */}
         <div className="flex flex-col mb-6 sm:mb-8 max-w-2xl">
-          {/* Subtitle with Teal Tie Icon */}
+          {/* Subtitle */}
           <div className="inline-flex items-center gap-2 mb-3.5">
             <svg
               viewBox="0 0 24 24"
@@ -64,13 +64,13 @@ export default function TestimonialSection() {
             </span>
           </div>
 
-          {/* Main Headline */}
+          {/* Main headline */}
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-[#111915] leading-[1.12] tracking-tight">
             {testimonials.title}
           </h2>
         </div>
 
-        {/* Carousel Container */}
+        {/* Carousel */}
         <Carousel
           setApi={setApi}
           opts={{
@@ -97,7 +97,7 @@ export default function TestimonialSection() {
           </CarouselContent>
         </Carousel>
 
-        {/* Carousel Pagination Dots at Bottom Center */}
+        {/* Pagination dots */}
         <div className="flex items-center justify-center gap-2 mt-8 sm:mt-10">
           {Array.from({ length: count || testimonialsData.length }).map((_, index) => (
             <button

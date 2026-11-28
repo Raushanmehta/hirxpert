@@ -40,14 +40,14 @@ export default function ContactSection() {
     };
 
     return (
-        <section id="contact" className="w-full bg-white font-sans py-10 sm:py-16 lg:py-20 select-none overflow-hidden">
+        <section id="contact" className="w-full bg-white font-sans py-10 sm:py-16 lg:py-20 select-none overflow-hidden scroll-mt-20">
             <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
 
-                    {/* Left Column: Heading + Subtitle + 3 Info Rows (50%) */}
+                    {/* Contact details */}
                     <div className="flex flex-col justify-center">
 
-                        {/* Pill Badge: CONTACT US */}
+                        {/* Section badge */}
                         <div className="inline-flex items-center gap-2 bg-[#0f4c3a]/10 text-[#0f4c3a] px-3.5 py-1.5 rounded-full w-fit mb-3.5">
                             <svg
                                 viewBox="0 0 24 24"
@@ -61,7 +61,7 @@ export default function ContactSection() {
                             </span>
                         </div>
 
-                        {/* Main Headline */}
+                        {/* Main headline */}
                         <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-[#111915] leading-[1.12] tracking-tight mb-4">
                             {contact.titleLine1} <br />
                             <span className="text-[#0f4c3a]">{contact.titleLine2}</span>
@@ -72,7 +72,7 @@ export default function ContactSection() {
                             {contact.description}
                         </p>
 
-                        {/* 3 Contact Info Rows */}
+                        {/* Contact rows */}
                         <div className="flex flex-col gap-6">
                             {contact.info.map((item, idx) => (
                                 <div key={idx} className="flex items-center gap-4 group">
@@ -103,12 +103,12 @@ export default function ContactSection() {
 
                     </div>
 
-                    {/* Right Column: Rounded Form Card Container (50%) */}
+                    {/* Contact form */}
                     <div className="w-full flex justify-center lg:justify-end">
                         <div className="w-full bg-[#f2f5f3] rounded-[28px] sm:rounded-[34px] p-6 sm:p-8 lg:p-9 border border-black/[0.04] shadow-[0_12px_45px_rgba(0,0,0,0.03)]">
                             <form onSubmit={handleSubmit} className="flex flex-col gap-5 sm:gap-6">
 
-                                {/* Row 1: First Name & Email Address */}
+                                {/* Name email */}
                                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                     <div className="flex flex-col">
                                         <label className="text-xs sm:text-[13px] font-bold text-[#111915] tracking-tight mb-2">
@@ -139,7 +139,7 @@ export default function ContactSection() {
                                     </div>
                                 </div>
 
-                                {/* Row 2: Phone Number & Service Name */}
+                                {/* Phone service */}
                                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                     <div className="flex flex-col">
                                         <label className="text-xs sm:text-[13px] font-bold text-[#111915] tracking-tight mb-2">
@@ -170,7 +170,7 @@ export default function ContactSection() {
                                     </div>
                                 </div>
 
-                                {/* Row 3: Message Textarea */}
+                                {/* Message textarea */}
                                 <div className="flex flex-col">
                                     <label className="text-xs sm:text-[13px] font-bold text-[#111915] tracking-tight mb-2">
                                         Message<span className="text-[#0f4c3a]">*</span>
@@ -185,7 +185,7 @@ export default function ContactSection() {
                                     />
                                 </div>
 
-                                {/* Submit SEND Button */}
+                                {/* Submit button */}
                                 <button
                                     type="submit"
                                     className="inline-flex items-center justify-center gap-3 bg-[#0f4c3a] hover:bg-[#15604a] active:scale-95 text-white text-xs sm:text-sm font-bold tracking-[0.14em] uppercase py-3.5 px-8 rounded-xl transition-all duration-200 shadow-md cursor-pointer self-start mt-1"

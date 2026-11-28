@@ -30,10 +30,10 @@ export default function ServiceSection() {
         <section id="services" className="w-full bg-[#f8faf8] font-sans py-10 sm:py-16 lg:py-20 select-none overflow-hidden">
             <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
 
-                {/* Section Header: Subtitle + Main Headline + Subtitle Description */}
+                {/* Service header */}
                 <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-6 sm:mb-8">
 
-                    {/* Subtitle with Teal Tie Icon */}
+                    {/* Subtitle */}
                     <div className="inline-flex items-center gap-2 ">
                         <svg
                             viewBox="0 0 24 24"
@@ -47,18 +47,18 @@ export default function ServiceSection() {
                         </span>
                     </div>
 
-                    {/* Main Headline */}
+                    {/* Main headline */}
                     <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-[#111915] leading-[1.12] tracking-tight mb-3">
                         {services.title}
                     </h2>
 
-                    {/* Subtitle Description */}
+                    {/* Description */}
                     <p className="text-[#607067] text-[13.5px] sm:text-[15px] font-normal leading-relaxed">
                         {services.description}
                     </p>
                 </div>
 
-                {/* Carousel Container */}
+                {/* Carousel */}
                 <Carousel
                     setApi={setApi}
                     opts={{
@@ -67,11 +67,11 @@ export default function ServiceSection() {
                     }}
                     className="w-full"
                 >
-                    <CarouselContent className="-ml-6">
+                    <CarouselContent className="-ml-6 items-stretch">
                         {servicesData.map((item) => (
                             <CarouselItem
                                 key={item.id}
-                                className="pl-6 basis-full md:basis-1/2 lg:basis-1/3"
+                                className="pl-6 basis-full md:basis-1/2 lg:basis-1/3 flex flex-col"
                             >
                                 <ServiceCard
                                     category={item.category}
@@ -85,7 +85,7 @@ export default function ServiceSection() {
                     </CarouselContent>
                 </Carousel>
 
-                {/* Carousel Pagination Dots at Bottom Center */}
+                {/* Pagination dots */}
                 <div className="flex items-center justify-center gap-2 mt-8 sm:mt-10">
                     {Array.from({ length: count || servicesData.length }).map((_, index) => (
                         <button

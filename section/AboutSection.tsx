@@ -13,10 +13,10 @@ export default function AboutSection() {
         <section id="about" className="w-full bg-white font-sans py-10 sm:py-16 lg:py-20 select-none overflow-hidden">
             <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
 
-                {/* Header Row: Subtitle + Large Heading on Left, CONTACT US Button on Right */}
+                {/* Header row */}
                 <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-6 sm:mb-8">
                     <div className="max-w-3xl">
-                        {/* Top Subtitle with Tie Icon */}
+                        {/* Subtitle */}
                         <div className="inline-flex items-center gap-2 mb-3.5">
                             <svg
                                 viewBox="0 0 24 24"
@@ -30,13 +30,13 @@ export default function AboutSection() {
                             </span>
                         </div>
 
-                        {/* Main Headline */}
+                        {/* Main headline */}
                         <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-[#111915] leading-[1.12] tracking-tight">
                             {about.title}
                         </h2>
                     </div>
 
-                    {/* CONTACT US CTA Button on Right */}
+                    {/* Contact button */}
                     <div className="shrink-0">
                         <Link
                             href={about.cta.href}
@@ -48,10 +48,10 @@ export default function AboutSection() {
                     </div>
                 </div>
 
-                {/* 2-Column Content: Left 3 Numbered Steps, Right Rounded Image Banner with Quote */}
+                {/* Main content */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
-                    {/* Left Column: Numbered Feature List (lg:col-span-6) */}
+                    {/* Features list */}
                     <div className="lg:col-span-6 flex flex-col divide-y divide-gray-100">
                         {about.features.map((item, index) => (
                             <div
@@ -59,12 +59,12 @@ export default function AboutSection() {
                                 className={`flex items-start gap-5 sm:gap-6 ${index === 0 ? "pb-7 sm:pb-8" : index === 1 ? "py-7 sm:py-8" : "pt-7 sm:pt-8"
                                     }`}
                             >
-                                {/* Number Circle Badge (01, 02, 03 in Dark Teal) */}
+                                {/* Number badge */}
                                 <div className="w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-[#0f4c3a] text-white flex items-center justify-center font-bold text-base sm:text-lg shrink-0 shadow-sm mt-0.5">
                                     {item.number}
                                 </div>
 
-                                {/* Text Content */}
+                                {/* Text content */}
                                 <div className="flex flex-col">
                                     <h3 className="text-lg sm:text-[21px] font-bold text-[#111915] tracking-tight mb-2">
                                         {item.title}
@@ -77,7 +77,7 @@ export default function AboutSection() {
                         ))}
                     </div>
 
-                    {/* Right Column: Rounded Team Image with Glass Quote Overlay (lg:col-span-6) */}
+                    {/* Image banner */}
                     <div className="lg:col-span-6 relative">
                         <div className="relative w-full aspect-[16/11] rounded-[36px] overflow-hidden shadow-[0_16px_50px_rgba(0,0,0,0.08)] bg-gray-100 border border-black/[0.04]">
                             <Image
@@ -89,7 +89,7 @@ export default function AboutSection() {
                                 className="object-cover object-center"
                             />
 
-                            {/* Bottom Frosted Glass Quote Bar */}
+                            {/* Quote bar */}
                             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/60 to-transparent p-5 sm:p-7 backdrop-blur-[2px]">
                                 <p className="text-white text-xs sm:text-[13.5px] leading-relaxed font-medium italic text-right max-w-md ml-auto">
                                     “{about.quote}”

@@ -51,7 +51,7 @@
         "variants": {
           "SkillFlowNavbar1": {
             "logo": {
-              "src": "/logo/logo.png",
+              "src": "/logo/logo-1.webp",
               "alt": "HIRXPERT - Human Resource",
               "width": 195,
               "height": 56
@@ -108,7 +108,7 @@
             },
             "phone": "+10 0000000000",
             "phoneHref": "tel:+10000000000",
-            "bannerImage": "/images/hero-banner.png",
+            "bannerImage": "/images/hero-banner.webp",
             "cardTopBadge": {
               "rating": 3,
               "text": "Find jobs in global"
@@ -129,7 +129,7 @@
               "label": "CONTACT US",
               "href": "#contact"
             },
-            "teamImage": "/images/about-team.png",
+            "teamImage": "/images/about-team.webp",
             "quote": "Take care of your employees, and they will take care of your business.",
             "quoteAuthor": "Richard Branson",
             "features": [
@@ -164,7 +164,7 @@
                 "category": "Find Top Talent",
                 "title": "Smart Talent Sourcing: Find the Right Fit",
                 "description": "Expert Guidance for Financial Growth. A trusted investment advisor helps clients make informed decisions by balancing risk and sustainable talent growth.",
-                "image": "/images/service-1.jpg",
+                "image": "/images/service-1.webp",
                 "iconName": "UserCheck"
               },
               {
@@ -172,7 +172,7 @@
                 "category": "Hiring Made Easy",
                 "title": "Executive Search & Leadership Hiring",
                 "description": "Targeted global headhunting for C-suite and senior leaders who steer organizations toward long-term innovation and industry excellence.",
-                "image": "/images/service-2.jpg",
+                "image": "/images/service-2.webp",
                 "iconName": "Handshake"
               },
               {
@@ -180,7 +180,7 @@
                 "category": "Legal HR Support",
                 "title": "Leadership Development & Coaching",
                 "description": "Comprehensive workforce upskilling, behavioral coaching, and executive mentorship designed to turn high potentials into tomorrow's executives.",
-                "image": "/images/service-3.jpg",
+                "image": "/images/service-3.webp",
                 "iconName": "Users2"
               },
               {
@@ -188,24 +188,8 @@
                 "category": "Compliance & Safety",
                 "title": "Workforce Strategy & Compliance Advisory",
                 "description": "Protect your business with airtight workplace compliance, labor policies, and proactive risk mitigation strategies tailored to evolving laws.",
-                "image": "/images/service-1.jpg",
+                "image": "/images/service-4.webp",
                 "iconName": "ShieldCheck"
-              },
-              {
-                "id": 5,
-                "category": "Performance Growth",
-                "title": "Talent Optimization & Retention Systems",
-                "description": "Design performance appraisal frameworks and competitive employee compensation matrices that inspire peak productivity and engagement.",
-                "image": "/images/service-2.jpg",
-                "iconName": "TrendingUp"
-              },
-              {
-                "id": 6,
-                "category": "Corporate Consulting",
-                "title": "Organizational Design & Culture Alignment",
-                "description": "Restructure teams for operational agility, clear communication hierarchies, and high-trust work environments built on measurable values.",
-                "image": "/images/service-3.jpg",
-                "iconName": "Briefcase"
               }
             ]
           }
@@ -220,7 +204,7 @@
                 "number": "01",
                 "tag": "Leadership",
                 "title": "HR Solutions for the Modern Workplace",
-                "image": "/images/cta-panel-1.jpg",
+                "image": "/images/cta-panels-1.webp",
                 "href": "#services",
                 "tagPosition": "bottom"
               },
@@ -229,7 +213,7 @@
                 "number": "02",
                 "tag": "Management",
                 "title": "Empowering Talent, Driving Success",
-                "image": "/images/cta-panel-2.jpg",
+                "image": "/images/cta-panels-2.webp",
                 "href": "#services",
                 "tagPosition": "top"
               },
@@ -238,7 +222,7 @@
                 "number": "03",
                 "tag": "Interview",
                 "title": "Strategic HR for a Thriving Workforce",
-                "image": "/images/cta-panel-3.jpg",
+                "image": "/images/cta-panels-3.webp",
                 "href": "#services",
                 "tagPosition": "bottom"
               },
@@ -247,7 +231,7 @@
                 "number": "04",
                 "tag": "Development",
                 "title": "HR Leadership: Strategies for Success",
-                "image": "/images/cta-panel-4.jpg",
+                "image": "/images/cta-panels-4.webp",
                 "href": "#services",
                 "tagPosition": "top"
               }
@@ -300,7 +284,7 @@
                 "content": "Working with Hirxpert has been an absolute game-changer for our organization. Their team provided expert guidance on streamlining our HR processes, from onboarding to quarterly performance reviews.",
                 "author": "Kristen Stewart",
                 "role": "Team Captain, TechSolutions",
-                "avatar": "/images/avatar-kristen.jpg"
+                "avatar": "/images/avatar-kristen.webp"
               },
               {
                 "id": 2,
@@ -308,7 +292,7 @@
                 "content": "The talent acquisition speed and precision exceeded our expectations. Every executive candidate presented was culturally aligned, thoroughly vetted, and ready to make an immediate impact.",
                 "author": "Angelina Jolie",
                 "role": "Chief People Officer, GlobalVentures",
-                "avatar": "/images/avatar-angelina.jpg"
+                "avatar": "/images/avatar-angelina.webp"
               },
               {
                 "id": 3,
@@ -316,7 +300,7 @@
                 "content": "Their retention and leadership coaching programs completely transformed our engineering department. Employee turnover plummeted by 38% within six months of implementation.",
                 "author": "David Miller",
                 "role": "VP Operations, ScaleUp Logistics",
-                "avatar": "/images/avatar-kristen.jpg"
+                "avatar": "/images/avatar-kristen.webp"
               },
               {
                 "id": 4,
@@ -324,7 +308,7 @@
                 "content": "From labor compliance audits to structuring seamless remote onboarding for hundreds of employees, their dedication and strategic insight are simply unmatched in the HR industry.",
                 "author": "Sophia Ramirez",
                 "role": "Managing Director, Apex Capital",
-                "avatar": "/images/avatar-angelina.jpg"
+                "avatar": "/images/avatar-angelina.webp"
               }
             ]
           }
@@ -407,7 +391,7 @@
         "variants": {
           "SkillFlowFooter1": {
             "logo": {
-              "src": "/logo/logo-white.png",
+              "src": "/logo/logo-1.webp",
               "alt": "HIRXPERT - Human Resource",
               "width": 210,
               "height": 56
@@ -435,6 +419,7 @@
                 "href": "https://youtube.com"
               }
             ],
+            "quicklinksTitle": "Quicklinks",
             "quicklinks": [
               {
                 "name": "Home",
@@ -465,6 +450,7 @@
                 "href": "#contact"
               }
             ],
+            "servicesTitle": "Our Services",
             "services": [
               {
                 "name": "Smart Talent Sourcing",
@@ -491,11 +477,15 @@
                 "href": "#services"
               }
             ],
+            "contactTitle": "Contact Info",
             "contactInfo": {
+              "inquiryLabel": "Inquiry",
               "phone": "+10 0000000000",
               "phoneHref": "tel:+10000000000",
+              "emailLabel": "Email info",
               "email": "info@xyz.com",
               "emailHref": "mailto:info@xyz.com",
+              "locationLabel": "Location info",
               "address": "3170 Rosewood Lane Unit 200 Beverly Hills, CA 90210"
             },
             "copyrightText": "© 2026 Copyright Hirxpert. All rights reserved. Powered by Lestow."
