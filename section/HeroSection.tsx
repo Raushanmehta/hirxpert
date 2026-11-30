@@ -23,8 +23,9 @@ export default function HeroSection() {
                         sizes="100vw"
                         className="object-cover object-top"
                     />
-                    {/* Clear overlay so the photo is sharp and fully visible */}
-                    <div className="absolute inset-0 bg-white/20" />
+                    {/* White shadow / vignette gradient from left and top where text sits, keeping the rest of image crystal clear */}
+                    <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/70 to-transparent w-[88%]" />
+                    <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/40 to-transparent h-[75%]" />
                 </div>
 
                 {/* Desktop Banner: visible on md and above */}
