@@ -47,9 +47,14 @@ export default function WhyChooseUsSection() {
               </div>
 
               {/* Main headline */}
-              <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-white leading-[1.12] tracking-tight mb-8 sm:mb-10">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-white leading-[1.12] tracking-tight mb-4">
                 {whyChooseUs.title}
               </h2>
+
+              {/* 8-word Description */}
+              <p className="text-white/80 text-sm sm:text-base leading-relaxed font-normal mb-4 sm:mb-6 max-w-md">
+                {(whyChooseUs as any).description || "Smart human resource solutions designed for your business growth."}
+              </p>
             </div>
 
             {/* Showcase image */}
@@ -72,23 +77,20 @@ export default function WhyChooseUsSection() {
             {whyChooseUs.stats.map((stat) => (
               <div
                 key={stat.id}
-                className={`rounded-2xl p-4 sm:p-5 sm:pr-8 backdrop-blur-md transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center gap-5 sm:gap-7 ${stat.highlighted
-                  ? "bg-white/[0.07] border border-[#f6cc66]/70 shadow-[0_8px_30px_rgba(246,204,102,0.1)]"
-                  : "bg-white/[0.05] border border-white/15 hover:border-white/30"
-                  }`}
+                className="group rounded-2xl p-4 sm:p-5 sm:pr-8 bg-white/[0.05] border border-white/15 backdrop-blur-md transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center gap-5 sm:gap-7 hover:bg-white/[0.09] hover:border-[#f6cc66] hover:shadow-[0_12px_35px_rgba(246,204,102,0.18)] hover:-translate-y-0.5 cursor-pointer"
               >
                 {/* Metric tag */}
-                <div className="w-[125px] sm:w-[135px] shrink-0 rounded-xl bg-white/[0.12] border border-white/10 p-3 sm:p-3.5 flex flex-col items-center justify-center text-center">
-                  <span className="text-white/80 text-xs font-semibold tracking-wide mb-0.5">
+                <div className="w-[125px] sm:w-[135px] shrink-0 rounded-xl bg-white/[0.12] border border-white/10 p-3 sm:p-3.5 flex flex-col items-center justify-center text-center group-hover:border-[#f6cc66]/50 group-hover:bg-[#f6cc66]/10 transition-colors duration-300">
+                  <span className="text-white/80 text-xs font-semibold tracking-wide mb-0.5 group-hover:text-[#f6cc66] transition-colors duration-300">
                     {stat.label}
                   </span>
-                  <span className="text-2xl sm:text-[28px] font-extrabold text-white leading-tight tracking-tight">
+                  <span className="text-2xl sm:text-[28px] font-extrabold text-white leading-tight tracking-tight group-hover:text-[#f6cc66] transition-colors duration-300">
                     {stat.value}
                   </span>
                 </div>
 
                 {/* Metric description */}
-                <p className="text-white/80 text-[13px] sm:text-[14px] leading-relaxed font-normal">
+                <p className="text-white/80 text-[13px] sm:text-[14px] leading-relaxed font-normal group-hover:text-white transition-colors duration-300">
                   {stat.description}
                 </p>
               </div>

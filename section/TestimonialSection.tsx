@@ -17,6 +17,7 @@ export default function TestimonialSection() {
   const [api, setApi] = useState<CarouselApi>();
   const [current, setCurrent] = useState(0);
   const [count, setCount] = useState(0);
+  const [isHovered, setIsHovered] = useState(false);
 
   useEffect(() => {
     if (!api) return;
@@ -28,9 +29,20 @@ export default function TestimonialSection() {
     });
   }, [api]);
 
+  // Auto-slide interval with pause on hover
+  useEffect(() => {
+    if (!api || isHovered) return;
+
+    const interval = setInterval(() => {
+      api.scrollNext();
+    }, 1000);
+
+    return () => clearInterval(interval);
+  }, [api, isHovered]);
+
   return (
     <section id="testimonials" className="relative w-full bg-[#fbfcfb] font-sans py-10 sm:py-16 lg:py-20 select-none overflow-hidden">
-      
+
       {/* Quote watermark */}
       <div className="absolute top-6 right-8 sm:right-16 lg:right-24 pointer-events-none opacity-[0.06] z-0 select-none">
         <svg
@@ -47,7 +59,7 @@ export default function TestimonialSection() {
       </div>
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
-        
+
         {/* Header */}
         <div className="flex flex-col mb-6 sm:mb-8 max-w-2xl">
           {/* Subtitle */}
@@ -70,32 +82,37 @@ export default function TestimonialSection() {
           </h2>
         </div>
 
-        {/* Carousel */}
-        <Carousel
-          setApi={setApi}
-          opts={{
-            align: "start",
-            loop: true,
-          }}
-          className="w-full"
+        {/* Carousel with auto-slide and pause-on-hover */}
+        <div
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
         >
-          <CarouselContent className="-ml-6">
-            {testimonialsData.map((item) => (
-              <CarouselItem
-                key={item.id}
-                className="pl-6 basis-full lg:basis-1/2"
-              >
-                <TestimonialCard
-                  rating={item.rating}
-                  content={item.content}
-                  author={item.author}
-                  role={item.role}
-                  avatar={item.avatar}
-                />
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-        </Carousel>
+          <Carousel
+            setApi={setApi}
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full"
+          >
+            <CarouselContent className="-ml-6">
+              {testimonialsData.map((item) => (
+                <CarouselItem
+                  key={item.id}
+                  className="pl-6 basis-full lg:basis-1/2"
+                >
+                  <TestimonialCard
+                    rating={item.rating}
+                    content={item.content}
+                    author={item.author}
+                    role={item.role}
+                    avatar={item.avatar}
+                  />
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+          </Carousel>
+        </div>
 
         {/* Pagination dots */}
         <div className="flex items-center justify-center gap-2 mt-8 sm:mt-10">
@@ -105,9 +122,8 @@ export default function TestimonialSection() {
               type="button"
               onClick={() => api?.scrollTo(index)}
               aria-label={`Go to slide ${index + 1}`}
-              className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
-                current === index ? "w-7 bg-[#0f4c3a]" : "w-2.5 bg-[#0f4c3a]/25 hover:bg-[#0f4c3a]/50"
-              }`}
+              className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${current === index ? "w-7 bg-[#0f4c3a]" : "w-2.5 bg-[#0f4c3a]/25 hover:bg-[#0f4c3a]/50"
+                }`}
             />
           ))}
         </div>

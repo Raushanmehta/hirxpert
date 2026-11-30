@@ -15,6 +15,7 @@ export default function ServiceSection() {
     const [api, setApi] = useState<CarouselApi>();
     const [current, setCurrent] = useState(0);
     const [count, setCount] = useState(0);
+    const [isHovered, setIsHovered] = useState(false);
 
     useEffect(() => {
         if (!api) return;
@@ -25,6 +26,17 @@ export default function ServiceSection() {
             setCurrent(api.selectedScrollSnap());
         });
     }, [api]);
+
+    // Auto-slide interval with pause on hover
+    useEffect(() => {
+        if (!api || isHovered) return;
+
+        const interval = setInterval(() => {
+            api.scrollNext();
+        }, 1000);
+
+        return () => clearInterval(interval);
+    }, [api, isHovered]);
 
     return (
         <section id="services" className="w-full bg-[#f8faf8] font-sans py-10 sm:py-16 lg:py-20 select-none overflow-hidden">
@@ -58,32 +70,37 @@ export default function ServiceSection() {
                     </p>
                 </div>
 
-                {/* Carousel */}
-                <Carousel
-                    setApi={setApi}
-                    opts={{
-                        align: "start",
-                        loop: true,
-                    }}
-                    className="w-full"
+                {/* Carousel with auto-slide and pause-on-hover */}
+                <div
+                    onMouseEnter={() => setIsHovered(true)}
+                    onMouseLeave={() => setIsHovered(false)}
                 >
-                    <CarouselContent className="-ml-6 items-stretch">
-                        {servicesData.map((item) => (
-                            <CarouselItem
-                                key={item.id}
-                                className="pl-6 basis-full md:basis-1/2 lg:basis-1/3 flex flex-col"
-                            >
-                                <ServiceCard
-                                    category={item.category}
-                                    title={item.title}
-                                    description={item.description}
-                                    image={item.image}
-                                    icon={item.icon}
-                                />
-                            </CarouselItem>
-                        ))}
-                    </CarouselContent>
-                </Carousel>
+                    <Carousel
+                        setApi={setApi}
+                        opts={{
+                            align: "start",
+                            loop: true,
+                        }}
+                        className="w-full"
+                    >
+                        <CarouselContent className="-ml-6 items-stretch">
+                            {servicesData.map((item) => (
+                                <CarouselItem
+                                    key={item.id}
+                                    className="pl-6 basis-full md:basis-1/2 lg:basis-1/3 flex flex-col"
+                                >
+                                    <ServiceCard
+                                        category={item.category}
+                                        title={item.title}
+                                        description={item.description}
+                                        image={item.image}
+                                        icon={item.icon}
+                                    />
+                                </CarouselItem>
+                            ))}
+                        </CarouselContent>
+                    </Carousel>
+                </div>
 
                 {/* Pagination dots */}
                 <div className="flex items-center justify-center gap-2 mt-8 sm:mt-10">

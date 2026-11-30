@@ -2,39 +2,55 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowDown, Star, ArrowUpRight } from "lucide-react";
+import { Phone, Star, ArrowUpRight } from "lucide-react";
 import { siteData } from "@/data";
 
 export default function HeroSection() {
     const { hero } = siteData;
 
     return (
-        <section id="home" className="relative w-full bg-[#f9faf9] font-sans overflow-hidden select-none min-h-[calc(100vh-80px)] flex items-center">
+        <section id="home" className="relative w-full bg-[#f9faf9] font-sans overflow-hidden select-none md:min-h-[calc(100vh-80px)] flex items-center">
 
-            {/* Background image */}
+            {/* Background image: Mobile (<md) & Desktop (>=md) */}
             <div className="absolute inset-0 z-0 pointer-events-none w-full h-full">
-                <Image
-                    src={hero.bannerImage}
-                    alt={`${hero.titleLine1} ${hero.titleLine2}`}
-                    fill
-                    priority
-                    sizes="100vw"
-                    className="object-cover object-center lg:object-[80%_center]"
-                />
+                {/* Mobile / Tablet Portrait Banner */}
+                <div className="block md:hidden absolute inset-0 w-full h-full">
+                    <Image
+                        src={(hero as any).mobileBannerImage || "/images/hero-banner-mobile.webp"}
+                        alt={`${hero.titleLine1} ${hero.titleLine2} mobile`}
+                        fill
+                        priority
+                        sizes="100vw"
+                        className="object-cover object-top"
+                    />
+                    {/* Clear overlay so the photo is sharp and fully visible */}
+                    <div className="absolute inset-0 bg-white/20" />
+                </div>
 
-                {/* Gradient overlay */}
-                <div className="absolute inset-0 bg-gradient-to-r from-[#f9faf9] via-[#f9faf9]/90 to-transparent w-full sm:w-[75%] lg:w-[58%]" />
+                {/* Desktop Banner: visible on md and above */}
+                <div className="hidden md:block absolute inset-0 w-full h-full">
+                    <Image
+                        src={hero.bannerImage}
+                        alt={`${hero.titleLine1} ${hero.titleLine2}`}
+                        fill
+                        priority
+                        sizes="100vw"
+                        className="object-cover object-center lg:object-[80%_center]"
+                    />
+                    {/* Gradient overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-r from-[#f9faf9] via-[#f9faf9]/90 to-transparent w-full sm:w-[75%] lg:w-[58%]" />
+                </div>
             </div>
 
             {/* Main container */}
-            <div className="relative z-10 max-w-[1440px] w-full mx-auto px-4 sm:px-6 lg:px-12 py-12 sm:py-16 lg:py-20">
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="relative z-10 max-w-[1440px] w-full mx-auto px-4 sm:px-6 lg:px-12 pt-24 pb-36 sm:py-16 lg:py-20">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
 
                     {/* Left content */}
                     <div className="lg:col-span-7 flex flex-col justify-center max-w-2xl">
 
                         {/* Subtitle */}
-                        <div className="inline-flex items-center gap-2.5 mb-6">
+                        <div className="inline-flex items-center gap-2.5 mb-4 sm:mb-6">
                             {/* Tie icon */}
                             <svg
                                 viewBox="0 0 24 24"
@@ -49,13 +65,13 @@ export default function HeroSection() {
                         </div>
 
                         {/* Main headline */}
-                        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[68px] font-extrabold text-[#111915] leading-[1.08] tracking-tight mb-6">
+                        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-[68px] font-extrabold text-[#111915] leading-[1.1] tracking-tight mb-5 sm:mb-6">
                             {hero.titleLine1} <br />
                             {hero.titleLine2}
                         </h1>
 
                         {/* Description */}
-                        <p className="text-[#55635b] text-sm sm:text-base md:text-[17px] leading-relaxed max-w-lg mb-8 font-normal">
+                        <p className="text-gray-900 md:text-[#55635b]  text-sm sm:text-base md:text-[17px] leading-relaxed max-w-lg mb-7 sm:mb-8 font-normal">
                             {hero.description}
                         </p>
 
@@ -70,9 +86,9 @@ export default function HeroSection() {
                         </div>
 
                         {/* Phone contact */}
-                        <div className="flex items-center gap-4 pt-2">
-                            <div className="w-8 h-8 rounded-full border border-black/20 flex items-center justify-center text-[#111915]">
-                                <ArrowDown className="w-3.5 h-3.5" />
+                        <div className="flex items-center gap-4">
+                            <div className="w-9 h-9 rounded-full border border-black/20 flex items-center justify-center text-[#111915] bg-white/60 shadow-xs">
+                                <Phone className="w-4 h-4 fill-current" />
                             </div>
                             <a
                                 href={hero.phoneHref}
@@ -85,7 +101,7 @@ export default function HeroSection() {
                     </div>
 
                     {/* Floating badges */}
-                    <div className="lg:col-span-5 relative h-full min-h-[300px] sm:min-h-[420px] pointer-events-none">
+                    <div className="hidden lg:block lg:col-span-5 relative h-full min-h-[420px] pointer-events-none">
 
                         {/* Floating card */}
                         <div className="absolute top-2 sm:top-6 right-2 sm:right-6 bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 shadow-[0_12px_35px_rgba(0,0,0,0.08)] border border-black/[0.04] flex flex-col items-center pointer-events-auto">

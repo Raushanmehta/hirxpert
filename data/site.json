@@ -109,6 +109,7 @@
             "phone": "+10 0000000000",
             "phoneHref": "tel:+10000000000",
             "bannerImage": "/images/hero-banner.webp",
+            "mobileBannerImage": "/images/hero-banner-mobile.webp",
             "cardTopBadge": {
               "rating": 3,
               "text": "Find jobs in global"
@@ -244,6 +245,7 @@
           "HirxpertWhyChooseUs1": {
             "badge": "Solutions We Provide",
             "title": "Why Choose Us",
+            "description": "Smart human resource solutions designed for your business growth.",
             "videoPrompt": "View What Our Client Feels",
             "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1",
             "stats": [
@@ -604,6 +606,7 @@
             "phone": "+10 0000000000",
             "phoneHref": "tel:+10000000000",
             "bannerImage": "/images/hero-banner.webp",
+            "mobileBannerImage": "/images/hero-banner-mobile.webp",
             "cardTopBadge": {
               "rating": 3,
               "text": "Find jobs in global"
@@ -739,6 +742,7 @@
           "HirxpertWhyChooseUs1": {
             "badge": "Solutions We Provide",
             "title": "Why Choose Us",
+            "description": "Smart human resource solutions designed for your business growth.",
             "videoPrompt": "View What Our Client Feels",
             "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1",
             "stats": [
